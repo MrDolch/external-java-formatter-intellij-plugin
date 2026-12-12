@@ -4,6 +4,12 @@
 
 ## [Unreleased] - 2025-02-01
 
+- support Java 25
+- upgrade java-formatter to configurable-java-format-2026.21.1-all-deps.jar
+- migrate the persisted formatter jar of older plugin versions to the newly bundled jar
+- remove outdated formatter jars from the plugin bundle
+- use the native --max-line-length flag instead of --width in default arguments
+
 ## [1.0.12] - 2025-06-10
 
 - Fix minor issues in code quality
